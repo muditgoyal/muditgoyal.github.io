@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-04T14:21:23.003609-07:00",
-  "event_count": 79,
+  "scraped_at": "2026-12-05T14:07:02.841963-07:00",
+  "event_count": 76,
   "sources": [
     "DoTheBay",
     "DowntownSF",
@@ -15,12 +15,12 @@
       "venue": "Dec",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-04T14:21:21.996027-07:00",
+      "start_time": "2026-12-05T14:07:01.626332-07:00",
       "price": "Free",
       "url": "https://downtownsf.org/do/lets-glow-sf-2025-1",
       "source": "DowntownSF",
       "image_url": "",
-      "id": "d14355f96d55"
+      "id": "59320a8c0a21"
     },
     {
       "title": "Nights of Wonder",
@@ -28,12 +28,12 @@
       "venue": "Transamerica Redwood Park",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-04T14:21:21.996718-07:00",
+      "start_time": "2026-12-05T14:07:01.626687-07:00",
       "price": "Free",
       "url": "https://downtownsf.org/do/nights-of-wonder-pyramid-of-light",
       "source": "DowntownSF",
       "image_url": "",
-      "id": "4080372f00e8"
+      "id": "c508506142bf"
     },
     {
       "title": "Exhibition",
@@ -41,12 +41,12 @@
       "venue": "Transamerica Pyramid Center",
       "neighborhood": "San Francisco",
       "category": "art",
-      "start_time": "2026-12-04T14:21:21.997483-07:00",
+      "start_time": "2026-12-05T14:07:01.627405-07:00",
       "price": "Free",
       "url": "https://downtownsf.org/do/exhibition-future-pastime-by-syd-mead",
       "source": "DowntownSF",
       "image_url": "",
-      "id": "ffcdd72734d1"
+      "id": "f47fd88b2307"
     },
     {
       "title": "Holidays at Filoli",
@@ -54,12 +54,12 @@
       "venue": "Filoli Historic House and Garden",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-04T14:21:22.320883-07:00",
+      "start_time": "2026-12-05T14:07:01.737640-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/14/holidays-at-filoli-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "b85d5956b5ae"
+      "id": "3d54a3e1882d"
     },
     {
       "title": "San Jose Holiday Lights 2026",
@@ -67,12 +67,12 @@
       "venue": "Discovery Meadow",
       "neighborhood": "San Francisco",
       "category": "art",
-      "start_time": "2026-12-04T14:21:22.322668-07:00",
+      "start_time": "2026-12-05T14:07:01.739497-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/13/san-jose-holiday-lights-2026-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "b95a999de6f3"
+      "id": "40f69e8c6aec"
     },
     {
       "title": "Glow",
@@ -80,12 +80,12 @@
       "venue": "Exploratorium",
       "neighborhood": "San Francisco",
       "category": "art",
-      "start_time": "2026-12-04T14:21:22.325019-07:00",
+      "start_time": "2026-12-05T14:07:01.741725-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/19/glow-exploratorium-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "130b1e2ffccf"
+      "id": "36ef337a9d50"
     },
     {
       "title": "Magic Of Lights: Drive-Through Holiday Lights Experience",
@@ -93,38 +93,25 @@
       "venue": "Toyota Pavilion at Concord",
       "neighborhood": "San Francisco",
       "category": "art",
-      "start_time": "2026-12-04T14:21:22.327287-07:00",
+      "start_time": "2026-12-05T14:07:01.743902-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/20/magic-of-lights-drive-through-holiday-lights-experience-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "7185656d3d15"
+      "id": "bb0744e02a01"
     },
     {
-      "title": "The String Cheese Incident",
+      "title": "Marc Maron",
       "description": "",
-      "venue": "Fox Theater",
-      "neighborhood": "San Francisco",
-      "category": "music",
-      "start_time": "2026-12-04T14:21:22.329075-07:00",
+      "venue": "The Castro",
+      "neighborhood": "Castro",
+      "category": "comedy",
+      "start_time": "2026-12-05T14:07:01.745594-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/the-string-cheese-incident-the-string-cheese-incident-tickets",
+      "url": "https://dothebay.com/events/2026/12/5/marc-maron-yammering-into-the-void-tour-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "2e54a94c28d2"
-    },
-    {
-      "title": "The Velveteen Rabbit",
-      "description": "",
-      "venue": "Blue Shield of California Theater at YBCA",
-      "neighborhood": "San Francisco",
-      "category": "theater",
-      "start_time": "2026-12-04T14:21:22.330796-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/2026/11/28/the-velveteen-rabbit-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "31e406c1de6d"
+      "id": "8e372d831386"
     },
     {
       "title": "John Summit",
@@ -132,38 +119,90 @@
       "venue": "Oakland Arena",
       "neighborhood": "San Francisco",
       "category": "music",
-      "start_time": "2026-12-04T14:21:22.332525-07:00",
+      "start_time": "2026-12-05T14:07:01.747257-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/john-summit-ctrl-escape-arena-tour-tickets",
+      "url": "https://dothebay.com/events/2026/12/5/john-summit-ctrl-escape-arena-tour-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "b972b671e14d"
+      "id": "f0f40d0f6127"
     },
     {
-      "title": "Tara Yummy",
+      "title": "The String Cheese Incident",
       "description": "",
-      "venue": "1015 Folsom",
+      "venue": "Fox Theater",
       "neighborhood": "San Francisco",
       "category": "music",
-      "start_time": "2026-12-04T14:21:22.334284-07:00",
+      "start_time": "2026-12-05T14:07:01.750619-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/tara-yummy-tickets",
+      "url": "https://dothebay.com/events/2026/12/5/the-string-cheese-incident-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "11b4a97df0ee"
+      "id": "7d7a37f47e62"
     },
     {
-      "title": "Dayton Dubois Live",
+      "title": "The Velveteen Rabbit",
       "description": "",
-      "venue": "La Peña Cultural Center",
+      "venue": "Blue Shield of California Theater at YBCA",
       "neighborhood": "San Francisco",
-      "category": "comedy",
-      "start_time": "2026-12-04T14:21:22.337171-07:00",
+      "category": "theater",
+      "start_time": "2026-12-05T14:07:01.752261-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/dayton-dubois-live-at-la-pena-tickets",
+      "url": "https://dothebay.com/events/2026/11/28/the-velveteen-rabbit-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "5ca9d0d594dd"
+      "id": "17b7db61d581"
+    },
+    {
+      "title": "Bit City at Mr. Bing's",
+      "description": "",
+      "venue": "Mr. Bing's",
+      "neighborhood": "San Francisco",
+      "category": "comedy",
+      "start_time": "2026-12-05T14:07:01.754083-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/weekly/sat/live-comedy-in-the-attic-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "b27b1bcbc385"
+    },
+    {
+      "title": "Tycho, nitemoves",
+      "description": "",
+      "venue": "Channel 24",
+      "neighborhood": "San Francisco",
+      "category": "music",
+      "start_time": "2026-12-05T14:07:01.755725-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/12/5/tycho-nitemoves-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "389caf4c263e"
+    },
+    {
+      "title": "it’s murph",
+      "description": "",
+      "venue": "Bill Graham Civic Auditorium",
+      "neighborhood": "San Francisco",
+      "category": "music",
+      "start_time": "2026-12-05T14:07:01.757367-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/12/5/it-s-murph-bill-graham-civic-auditorium-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "e071225a50c4"
+    },
+    {
+      "title": "Desert Dwellers",
+      "description": "",
+      "venue": "Public Works",
+      "neighborhood": "Mission",
+      "category": "music",
+      "start_time": "2026-12-05T14:07:01.758837-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/12/5/desert-dwellers-presented-by-public-works-bicycle-day-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "d1784d67a84e"
     },
     {
       "title": "Cityline Winter Ice Rink",
@@ -171,64 +210,51 @@
       "venue": "Downtown Sunnyvale",
       "neighborhood": "San Francisco",
       "category": "outdoor",
-      "start_time": "2026-12-04T14:21:22.339426-07:00",
+      "start_time": "2026-12-05T14:07:01.760996-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/24/cityline-winter-ice-rink-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "4bc1ea533d04"
+      "id": "8910d7a30c0e"
     },
     {
-      "title": "Secret Comedy Show",
+      "title": "AURA",
       "description": "",
-      "venue": "Mr. Mahjong's",
+      "venue": "Grace Cathedral",
       "neighborhood": "San Francisco",
-      "category": "comedy",
-      "start_time": "2026-12-04T14:21:22.341144-07:00",
+      "category": "culture",
+      "start_time": "2026-12-05T14:07:01.764386-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/weekly/fri/sf-secret-speakeasy-comedy-show-tickets",
+      "url": "https://dothebay.com/events/2026/12/5/aura-grace-cathedral-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "7c4bc92d12b9"
+      "id": "0d8cbab45974"
     },
     {
-      "title": "Nirosta Steel",
+      "title": "Kamasi Washington",
       "description": "",
-      "venue": "The Independent",
-      "neighborhood": "Western Addition",
+      "venue": "The UC Theatre",
+      "neighborhood": "San Francisco",
       "category": "music",
-      "start_time": "2026-12-04T14:21:22.342882-07:00",
+      "start_time": "2026-12-05T14:07:01.766024-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/nirosta-steel-tickets",
+      "url": "https://dothebay.com/events/2026/12/5/kamasi-washington-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "1270e533c8ca"
+      "id": "6872dd6a86b5"
     },
     {
-      "title": "Greg Fitzsimmons",
+      "title": "Trivium",
       "description": "",
-      "venue": "Punch Line San Francisco",
-      "neighborhood": "Financial District",
-      "category": "comedy",
-      "start_time": "2026-12-04T14:21:22.344422-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/greg-fitzsimmons-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "ca441830306b"
-    },
-    {
-      "title": "Guy J",
-      "description": "",
-      "venue": "Public Works",
-      "neighborhood": "Mission",
+      "venue": "The Masonic",
+      "neighborhood": "Nob Hill",
       "category": "music",
-      "start_time": "2026-12-04T14:21:22.345999-07:00",
+      "start_time": "2026-12-05T14:07:01.767486-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/guy-j-presented-by-public-works-safra-konnekted-tickets",
+      "url": "https://dothebay.com/events/2026/12/5/trivium-crown-in-the-grave-world-tour-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "8dddf02dd25b"
+      "id": "438d5bd92709"
     },
     {
       "title": "Kyle Kinane",
@@ -236,12 +262,12 @@
       "venue": "Cobb's Comedy Club",
       "neighborhood": "North Beach",
       "category": "comedy",
-      "start_time": "2026-12-04T14:21:22.347531-07:00",
+      "start_time": "2026-12-05T14:07:01.768936-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/kyle-kinane-tickets-kl0ldml",
+      "url": "https://dothebay.com/events/2026/12/5/kyle-kinane-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "795f0d0b2ad3"
+      "id": "9742273c8c7d"
     },
     {
       "title": "Winterfest 2026",
@@ -249,12 +275,38 @@
       "venue": "Salesforce Park",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-04T14:21:22.350480-07:00",
+      "start_time": "2026-12-05T14:07:01.771741-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/4/winterfest-tjpa-salesforce-park-2026-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "fe4f993cf5e3"
+      "id": "ec215fed6262"
+    },
+    {
+      "title": "Dragon Smoke",
+      "description": "",
+      "venue": "The Independent",
+      "neighborhood": "Western Addition",
+      "category": "music",
+      "start_time": "2026-12-05T14:07:01.773381-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/12/5/dragon-smoke-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "89b8ea0b2f5f"
+    },
+    {
+      "title": "Greg Fitzsimmons",
+      "description": "",
+      "venue": "Punch Line San Francisco",
+      "neighborhood": "Financial District",
+      "category": "comedy",
+      "start_time": "2026-12-05T14:07:01.774837-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/12/5/greg-fitzsimmons-tickets-nl0mvjq",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "034c7f648d8a"
     },
     {
       "title": "Nest x Gap Inc. Holiday Market",
@@ -262,246 +314,12 @@
       "venue": "Gap Inc. Headquarters",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-04T14:21:22.353441-07:00",
+      "start_time": "2026-12-05T14:07:01.777617-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/4/nest-x-gap-inc-holiday-market-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "e77c5248d58e"
-    },
-    {
-      "title": "RM x SFMOMA: Between You and Me",
-      "description": "",
-      "venue": "SFMOMA",
-      "neighborhood": "SoMa",
-      "category": "art",
-      "start_time": "2026-12-04T14:21:22.355156-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/2026/10/3/rm-x-sfmoma-between-you-and-me-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "17b778e1d643"
-    },
-    {
-      "title": "Holiday Shopping at The PIER",
-      "description": "",
-      "venue": "PIER 39",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-04T14:21:22.356933-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/2026/11/16/holiday-shopping-at-the-pier-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "cbfcf1591e4b"
-    },
-    {
-      "title": "Grisman, Bowling & Flansburg Trio",
-      "description": "",
-      "venue": "The Freight",
-      "neighborhood": "San Francisco",
-      "category": "music",
-      "start_time": "2026-12-04T14:21:22.358474-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/grisman-bowling-flansburg-trio-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "cd1bb317ff56"
-    },
-    {
-      "title": "ArcoStrum",
-      "description": "",
-      "venue": "The Studio",
-      "neighborhood": "San Francisco",
-      "category": "music",
-      "start_time": "2026-12-04T14:21:22.359577-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/4/arcostrum-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "db37693ca605"
-    },
-    {
-      "title": "After Glow",
-      "description": "",
-      "venue": "5pm - 8pm",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-04T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/after-glow-lets-glow-sf",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "db98e5892115"
-    },
-    {
-      "title": "Let’s Glow with the Corgs",
-      "description": "",
-      "venue": "6pm - 8pm",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-04T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/lets-glow-with-the-corgs-everyone-loves-a-corgi",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "ab1e0fa988c5"
-    },
-    {
-      "title": "Countdown to Glow",
-      "description": "",
-      "venue": "6pm - 7pm",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-04T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/countdown-to-glow-1",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "233592104431"
-    },
-    {
-      "title": "Float into the Weekend with Reiki",
-      "description": "Going back to work after a long weekend takes a toll, but you don't have to carry that exhaustion into your weekend. Give yourself the rest and relaxation you deserve. This Friday, try a 30-minute 1:1 Transcendent Healing Flow session — a powerful virtual Energy Healing experience combining Meditati",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-04T22:00:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/limitless-possibilities-healing-community/events/317635051/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-4-square.webp",
-      "id": "e5d87dd0c401"
-    },
-    {
-      "title": "Children and AI: Connecting developmental neuroscience to design and governance",
-      "description": "",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-04T22:30:00.000Z",
-      "price": "See listing",
-      "url": "https://luma.com/ab1s2u9z",
-      "source": "Luma",
-      "image_url": "",
-      "id": "32e07811a0b8"
-    },
-    {
-      "title": "Build your first AI Agent : Claude Code",
-      "description": "Everyone is talking about AI agents. Very few people have built one. In 60 minutes, you will. Build Your First AI Agent is a free, live, hands-on series. Every session adds one real skill to the same project: a Job Hunt Agent that reads a job post, compares it to your resume, and tells you where you",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "tech",
-      "start_time": "2026-12-05T01:00:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/stackle-your-career-lab/events/317310635/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
-      "id": "47f3e00c1920"
-    },
-    {
-      "title": "Baharak Khaleghi: Don't Look at Me",
-      "description": "",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-05T02:00:00.000Z",
-      "price": "See listing",
-      "url": "https://luma.com/5d6ysyxi",
-      "source": "Luma",
-      "image_url": "",
-      "id": "6365d9e93aa6"
-    },
-    {
-      "title": "Book Swap+ Movie Night!",
-      "description": "",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "film",
-      "start_time": "2026-12-05T02:00:00.000Z",
-      "price": "See listing",
-      "url": "https://luma.com/t0cgbdsk",
-      "source": "Luma",
-      "image_url": "",
-      "id": "a7af9784fdb6"
-    },
-    {
-      "title": "Chasing Lights, Stop 3 -- Let's Glow SF, Opening Night",
-      "description": "**✨ Chasing Lights, Stop 3: Let's Glow SF, Opening Night** For **ten nights** each December, downtown San Francisco's landmarks become giant moving canvases. Let's Glow SF bills itself as the nation's **largest** free holiday projection arts festival. Now in its sixth year, it has quickly become Dow",
-      "venue": "Sana’a cafe",
-      "neighborhood": "San Francisco",
-      "category": "art",
-      "start_time": "2026-12-05T02:30:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/townflame/events/317449608/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
-      "id": "e71baa62ab4e"
-    },
-    {
-      "title": "Games and Ale at Almanac",
-      "description": "Join us for a casual social, playing some board games at Almanac Brewing. Bring an easy card or board game to share and play with others (no monopoly) Some game ideas: -Uno -Sequence -What do you Meme -Codenames -Jenga -Catan -Connect4 -Hues and Cues",
-      "venue": "Almanac Beer Co.",
-      "neighborhood": "San Francisco",
-      "category": "theater",
-      "start_time": "2026-12-05T02:30:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/bay-area-social-scene/events/316970663/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
-      "id": "0dae99b309b1"
-    },
-    {
-      "title": "MIRRORING",
-      "description": "",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-05T03:00:00.000Z",
-      "price": "See listing",
-      "url": "https://luma.com/ruq6e0x2",
-      "source": "Luma",
-      "image_url": "",
-      "id": "e286e8086ccf"
-    },
-    {
-      "title": "The Hunger Games 13k Adventure Quest | Berkeley",
-      "description": "Atheon Quest #400: An epic 13k adventure obstacle course race competition based on Panema and the world of The Hunger Games book & film franchise. You or your team will race to become the next victor of The Hunger Games. But unlike the version in the books, you're not tributes, and your life is not ",
-      "venue": "Martin Luther King Jr. Civic Center Park",
-      "neighborhood": "Civic Center",
-      "category": "lectures",
-      "start_time": "2026-12-05T16:00:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/atheon/events/317561743/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-3-square.webp",
-      "id": "c14439f309e4"
-    },
-    {
-      "title": "Builders who Run SF — 5K",
-      "description": "",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "outdoor",
-      "start_time": "2026-12-05T17:00:00.000Z",
-      "price": "See listing",
-      "url": "https://luma.com/llikl9s7",
-      "source": "Luma",
-      "image_url": "",
-      "id": "3eb33f5b9732"
-    },
-    {
-      "title": "Headlands Group Ride Powered by Rox, Pink Puffin & NorCal Breakers",
-      "description": "",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-05T17:00:00.000Z",
-      "price": "See listing",
-      "url": "https://luma.com/6098fikm",
-      "source": "Luma",
-      "image_url": "",
-      "id": "e70306bb0244"
+      "id": "d50562569c39"
     },
     {
       "title": "San Francisco | Claude Community x Release Before Ready",
@@ -569,19 +387,6 @@
       "id": "69e7c9394121"
     },
     {
-      "title": "49 Hills Challenge #3 — Victorian Heights, Golden Gate Park & Hidden Stairways",
-      "description": "Our quest to summit all 49 hills of San Francisco continues! With nine hills behind us, we’re setting our sights on eight more as we explore some of the city’s most beautiful and lesser-known hilltop neighborhoods. Beginning at iconic Alamo Square, we’ll weave our way through historic neighborhoods,",
-      "venue": "Meeting Location: Alamo Square",
-      "neighborhood": "San Francisco",
-      "category": "outdoor",
-      "start_time": "2026-12-05T20:00:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/san-francisco-urban-explorers/events/317563110/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-5-square.webp",
-      "id": "e4ed282b31c2"
-    },
-    {
       "title": "AI Filmmaking Creator Day",
       "description": "",
       "venue": "",
@@ -621,6 +426,19 @@
       "id": "617f99c1d575"
     },
     {
+      "title": "Meet Asian Singles-Open to All @ Sweetheart and G&Y Cafes SF",
+      "description": "**Importan**t: Please see the backup plan in the Discussion section. # **Meet Asian Singles at Sweetheart Cafe (Open to All)** 📅 December 5 🕒 3:00 PM - 5:00 PM 📍 Sweetheart Cafe, San Francisco Looking for a relaxed way to meet new people? Join us for an afternoon of desserts, drinks, and conversatio",
+      "venue": "Sweetheart Cafe",
+      "neighborhood": "San Francisco",
+      "category": "art",
+      "start_time": "2026-12-05T23:00:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/castro-valleme/events/317384327/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-4-square.webp",
+      "id": "71947234d1bd"
+    },
+    {
       "title": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
       "description": "",
       "venue": "",
@@ -645,6 +463,32 @@
       "source": "Luma",
       "image_url": "",
       "id": "2cdd6ac67fef"
+    },
+    {
+      "title": "Board Games at Upcider",
+      "description": "Ordering a drink/food item is required. Our hosts are gracious enough to allow us to use their space; we should reciprocate accordingly by supporting their business. **Food & Drinks x Board Games** Join us for a casual evening of board games at Upcider. Whether you've been playing for years or just ",
+      "venue": "Upcider",
+      "neighborhood": "San Francisco",
+      "category": "food",
+      "start_time": "2026-12-06T02:00:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/san-francisco-sociale-meetup-group/events/316781711/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
+      "id": "1df7c3e83036"
+    },
+    {
+      "title": "☕ Italian Coffee & Pastries at Poesia Café Montgomery ",
+      "description": "Join us for a relaxing coffee meetup at **Poesia Café Montgomery!** Come enjoy authentic Italian coffees, delicious pastries, and great conversation in a cozy café atmosphere. Whether you're craving a rich espresso, a creamy cappuccino, or a sweet Italian treat, this is a perfect opportunity to unwi",
+      "venue": "Poesia Cafe Montgomery",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-06T17:30:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/have-fun-make-friends-sf/events/317229511/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-4-square.webp",
+      "id": "a8b6aab28912"
     },
     {
       "title": "HEAD WEST Marketplace",
@@ -684,6 +528,19 @@
       "source": "DowntownSF",
       "image_url": "",
       "id": "717220c16f55"
+    },
+    {
+      "title": "Scaling Robotics: What Comes Next",
+      "description": "",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-06T23:00:00.000Z",
+      "price": "See listing",
+      "url": "https://luma.com/u3vy5bn5",
+      "source": "Luma",
+      "image_url": "",
+      "id": "9e35cfd5cf33"
     },
     {
       "title": "Moda's Poker Night",
@@ -738,6 +595,19 @@
       "id": "cbb3611f17e5"
     },
     {
+      "title": "Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics",
+      "description": "",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "tech",
+      "start_time": "2026-12-08T02:00:00.000Z",
+      "price": "See listing",
+      "url": "https://luma.com/mission-khoj",
+      "source": "Luma",
+      "image_url": "",
+      "id": "feedc3f75d61"
+    },
+    {
       "title": "Unlaunched: Live Demos & Drinks",
       "description": "",
       "venue": "",
@@ -749,6 +619,32 @@
       "source": "Luma",
       "image_url": "",
       "id": "daa7a3d350dc"
+    },
+    {
+      "title": "European Xmas Party with a16z speedrun🎄",
+      "description": "",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "art",
+      "start_time": "2026-12-08T02:30:00.000Z",
+      "price": "See listing",
+      "url": "https://luma.com/5fh95pq5",
+      "source": "Luma",
+      "image_url": "",
+      "id": "8b80ae909ec0"
+    },
+    {
+      "title": "San Francisco Philosophy Club x CIMC",
+      "description": "",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-08T03:00:00.000Z",
+      "price": "See listing",
+      "url": "https://luma.com/h3nk660k",
+      "source": "Luma",
+      "image_url": "",
+      "id": "5c64e5e3bbc1"
     },
     {
       "title": "CA+D Holiday Market!",
@@ -777,6 +673,45 @@
       "id": "3af345dcc094"
     },
     {
+      "title": "SPC Post Training Forum: Harvey",
+      "description": "",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-08T22:30:00.000Z",
+      "price": "See listing",
+      "url": "https://luma.com/spc-post-training-harvey",
+      "source": "Luma",
+      "image_url": "",
+      "id": "ee96b6f01c95"
+    },
+    {
+      "title": "Canva Demo Day",
+      "description": "",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-08T23:00:00.000Z",
+      "price": "See listing",
+      "url": "https://luma.com/usecorgi-we7t",
+      "source": "Luma",
+      "image_url": "",
+      "id": "a1de9e5414a8"
+    },
+    {
+      "title": "Metrics-based Dating Project (Sacramento Area)",
+      "description": "",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-09T03:00:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/metrics-dating-project/events/317651640/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-5-square.webp",
+      "id": "af522903298c"
+    },
+    {
       "title": "Mahjong & Martinis at The Jay",
       "description": "",
       "venue": "The Jay Hotel",
@@ -788,6 +723,32 @@
       "source": "DowntownSF",
       "image_url": "",
       "id": "6356d874356b"
+    },
+    {
+      "title": "Coworking Body Double",
+      "description": "**Body Doubling Meetup** **Turning intention into action—together** **Description** **This is a structured coworking session designed to help you get things done.** **If you’ve ever struggled to start, stay focused, or follow through on tasks—you’re not alone. Body doubling is a simple but powerful ",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "art",
+      "start_time": "2026-12-09T20:00:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/adhd-progress-league-support-group/events/316585075/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
+      "id": "5b4f3e772437"
+    },
+    {
+      "title": "Real Estate Investment, Financing & Tax Strategies — Biweekly Q&A",
+      "description": "🔗 **Join the Microsoft Teams meeting:** [https://teams.microsoft.com/meet/2612402890473686?p=Wtv2DWQiZxt7RHDjU4](https://teams.microsoft.com/meet/2612402890473686?p=Wtv2DWQiZxt7RHDjU4) 🏡 Join buyers, sellers, investors, and real estate professionals for a practical weekly Q&A on real estate investin",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "nightlife",
+      "start_time": "2026-12-10T02:30:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/realestate-investing-financing-tax/events/316687129/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-3-square.webp",
+      "id": "08b1f00e58be"
     },
     {
       "title": "After Dark at the Exploratorium: Wander, Then Talk",
@@ -881,6 +842,19 @@
       "id": "3ffea8ffdbcb"
     },
     {
+      "title": "AI Tech & Startup Night — San Francisco",
+      "description": "**Nomad Global Hub** brings together builders, founders, and tech professionals for a night of curated networking and high-impact startup pitches. **Community Pass spots are limited — reserve yours before they're gone.** **RSVP: [Reserve your spot](https://luma.com/l3hjobxa)** With a track record of",
+      "venue": "Liberties",
+      "neighborhood": "San Francisco",
+      "category": "tech",
+      "start_time": "2026-12-16T23:00:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/nomad-new-york/events/317466409/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
+      "id": "c181103563cc"
+    },
+    {
       "title": "New Friends & New Connections Meetup",
       "description": "This is a great opportunity to meet new people and make new connections. Feel free to bring a friend or join solo. Everyone is welcome. Let’s speed date for eight minutes and see if you click. Make new friends and new connections! The location will be updated based on the RSVP numbers. Please DM if ",
       "venue": "Rye Cocktail Bar",
@@ -959,19 +933,6 @@
       "id": "8d73a82c439b"
     },
     {
-      "title": "Every Thursday: “Inner Circle” Dance Party at White Rabbit (SF) - FREE",
-      "description": "The post Every Thursday: “Inner Circle” Dance Party at White Rabbit (SF) appeared first on Funcheap .",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "art",
-      "start_time": "2026-12-31T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-white-rabbit-sf-103/",
-      "source": "FunCheap",
-      "image_url": "",
-      "id": "f4a05dc2aced"
-    },
-    {
       "title": "New Year's Eve Party at PABU",
       "description": "",
       "venue": "",
@@ -1011,30 +972,30 @@
       "id": "7686ce04b1dc"
     },
     {
-      "title": "“Wiener Wednesday” Free Hot Dog Night at Rye (SF) - FREE",
-      "description": "The post “Wiener Wednesday” Free Hot Dog Night at Rye (SF) appeared first on Funcheap .",
+      "title": "SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Showcase (7p + 9p) - FREE",
+      "description": "The post SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Showcase (7p + 9p) appeared first on Funcheap .",
       "venue": "",
       "neighborhood": "San Francisco",
-      "category": "food",
-      "start_time": "2027-01-27T19:00:00-07:00",
+      "category": "comedy",
+      "start_time": "2027-01-29T19:00:00-07:00",
       "price": "Free",
-      "url": "https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-246/",
+      "url": "https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-showcase-7p-9p-92/",
       "source": "FunCheap",
       "image_url": "",
-      "id": "2874b414dd81"
+      "id": "fad409068ec1"
     },
     {
-      "title": "16th & Mission Open Mic (w/out a mic) - FREE",
-      "description": "The post 16th & Mission Open Mic (w/out a mic) appeared first on Funcheap .",
+      "title": "“Pay-What-You-Can” Taco Day at SF’s Tato (Every Friday) - FREE",
+      "description": "The post “Pay-What-You-Can” Taco Day at SF’s Tato (Every Friday) appeared first on Funcheap .",
       "venue": "",
-      "neighborhood": "Mission",
+      "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2027-01-28T19:00:00-07:00",
+      "start_time": "2027-01-29T19:00:00-07:00",
       "price": "Free",
-      "url": "https://sf.funcheap.com/16th-mission-open-mic-w-out-a-mic-275/",
+      "url": "https://sf.funcheap.com/pay-what-you-can-taco-day-at-sfs-tato-every-friday-316/",
       "source": "FunCheap",
       "image_url": "",
-      "id": "0fe350b08788"
+      "id": "5d70b648843f"
     }
   ]
 }
