@@ -4,11 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Acontece SF — What's Happening in San Francisco</title>
-  <meta name="description" content="Curated events in San Francisco, scraped from the best sources across the city.">
+  <meta name="description" content="Browse upcoming events in San Francisco by day and category.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
+    [hidden] { display: none !important; }
     :root {
       --bg: #ede8e4;
       --bg-warm: #e0dbd6;
@@ -99,33 +100,6 @@
       border-top: 1px solid var(--border);
       font-size: 0.8rem;
       color: var(--text-muted);
-    }
-
-    .header-meta .scraped-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 3px 10px;
-      border-radius: 12px;
-      background: var(--pacific-light);
-      color: var(--pacific);
-      font-weight: 500;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .scraped-badge .dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--pacific);
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
     }
 
     /* ── Week Nav ── */
@@ -303,21 +277,8 @@
     }
 
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 22px 26px;
-      margin-bottom: 10px;
-      transition: all 0.25s;
-      cursor: pointer;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .card:hover {
-      box-shadow: var(--shadow-md);
-      border-color: var(--border);
-      transform: translateY(-2px);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 0;
     }
 
     .card-inner {
@@ -392,26 +353,13 @@
 
     .card-tag {
       display: inline-block;
-      padding: 2px 9px;
-      border-radius: 10px;
+      color: var(--text-secondary);
       font-size: 0.65rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
 
-    .card-tag.comedy { background: #fef3c7; color: #a16207; }
-    .card-tag.music { background: #ede9fe; color: #6d28d9; }
-    .card-tag.film { background: #dbeafe; color: #2563eb; }
-    .card-tag.culture { background: #fce7f3; color: #be185d; }
-    .card-tag.tech { background: #d1fae5; color: #047857; }
-    .card-tag.food { background: #fed7aa; color: #c2410c; }
-    .card-tag.outdoor { background: #ccfbf1; color: #0f766e; }
-    .card-tag.nightlife { background: #e0e7ff; color: #4338ca; }
-    .card-tag.art { background: #fae8ff; color: #a21caf; }
-    .card-tag.lectures { background: #f1f5f9; color: #475569; }
-    .card-tag.theater { background: #fecaca; color: #dc2626; }
-    .card-tag.sports { background: #bbf7d0; color: #16a34a; }
 
     .card-time {
       font-size: 0.78rem;
@@ -433,12 +381,6 @@
       text-align: center;
       padding: 80px 0;
       color: var(--text-muted);
-    }
-
-    .empty .icon {
-      font-size: 2.5rem;
-      margin-bottom: 16px;
-      opacity: 0.5;
     }
 
     .empty p {
@@ -529,7 +471,6 @@
       </div>
     </div>
     <div class="header-meta">
-      <span class="scraped-badge"><span class="dot"></span> Live data</span>
       <span id="scrapedAt"></span>
       <span id="eventCount"></span>
     </div>
@@ -555,7 +496,7 @@
   </main>
 
   <footer>
-    <p>Acontece SF — Aggregated from real sources across the city.</p>
+    <p>Event sources</p>
     <div class="sources-grid">
       <a href="https://sf.funcheap.com" target="_blank">FunCheap SF</a>
       <a href="https://www.eventbrite.com/d/ca--san-francisco/events/" target="_blank">Eventbrite</a>
@@ -613,8 +554,12 @@ async function loadEvents() {
       `Updated ${new Date(scrapedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}`;
     document.getElementById('eventCount').textContent = `${allEvents.length} events`;
   } catch (err) {
-    console.warn('Could not load events.json, using sample data:', err);
-    allEvents = getSampleEvents();
+    console.error('Could not load events.json:', err);
+    document.querySelector('.header-meta').hidden = true;
+    document.querySelector('.week-bar').hidden = true;
+    document.getElementById('feed').innerHTML =
+      '<div class="empty" role="status"><p>Events couldn’t load. Refresh the page to try again.</p></div>';
+    return;
   }
 
   // Default to today
@@ -622,42 +567,6 @@ async function loadEvents() {
   activeDay.setHours(0, 0, 0, 0);
   weekStart = getMonday(activeDay);
   render();
-}
-
-// ── Sample fallback events ──
-function getSampleEvents() {
-  const now = new Date();
-  const base = getMonday(now);
-  const ev = (dayOff, hour, title, venue, hood, cat, price, desc) => {
-    const d = new Date(base);
-    d.setDate(d.getDate() + dayOff);
-    d.setHours(hour, 0, 0, 0);
-    return {
-      title, description: desc, venue, neighborhood: hood, category: cat,
-      start_time: d.toISOString(), price, url: '', source: 'sample',
-      image_url: '', id: Math.random().toString(36).slice(2, 10), _date: d,
-    };
-  };
-  return [
-    ev(0, 19, 'Open Mic Comedy Night', 'The Setup', 'Inner Sunset', 'comedy', 'Free', 'Weekly open mic featuring Bay Area comedians.'),
-    ev(0, 19, 'Monday Jazz Sessions', 'SFJAZZ Center', 'Hayes Valley', 'music', '$35', 'Intimate jazz performances every Monday evening.'),
-    ev(1, 18, 'Author Talk: Ocean Vuong', 'City Lights Bookstore', 'North Beach', 'lectures', 'Free', 'Acclaimed poet reads from new collection.'),
-    ev(1, 19, 'Wong Kar-wai Retrospective', 'Roxie Theater', 'Mission', 'film', '$14', 'Screening of In the Mood for Love.'),
-    ev(2, 20, 'Headliner: Aparna Nancherla', "Cobb's Comedy Club", 'North Beach', 'comedy', '$30', 'Netflix comedian headlines with special guests.'),
-    ev(2, 18, 'SF Python Meetup', 'GitHub HQ', 'SoMa', 'tech', 'Free', 'Building production APIs with FastAPI.'),
-    ev(3, 20, 'Thundercat Live', 'Great American Music Hall', 'Tenderloin', 'music', '$55', 'Bass virtuoso and genre-blender returns.'),
-    ev(3, 19, 'Vertigo on 35mm', 'Castro Theatre', 'Castro', 'film', '$18', "Hitchcock's SF classic projected on film."),
-    ev(3, 17, 'First Thursdays at YBCA', 'Yerba Buena Center for the Arts', 'SoMa', 'art', 'Free', 'Gallery openings and artist talks.'),
-    ev(4, 20, 'Khruangbin', 'The Warfield', 'Mid-Market', 'music', '$70', 'Houston trios hypnotic global-funk grooves.'),
-    ev(4, 18, 'Legion of Honor After Hours', 'Legion of Honor', 'Lincoln Park', 'culture', '$30', 'Champagne, string quartet, and Bay views.'),
-    ev(4, 21, 'Friday Night Improv', 'The Setup', 'Inner Sunset', 'comedy', '$15', 'Two improv troupes face off. BYOB.'),
-    ev(5, 8, 'Ferry Plaza Farmers Market', 'Ferry Building', 'Embarcadero', 'food', 'Free', 'Saturday institution. 100+ vendors.'),
-    ev(5, 13, 'Golden Gate Park Band', 'Golden Gate Park', 'Golden Gate Park', 'music', 'Free', 'Free concert at Spreckels Temple of Music.'),
-    ev(5, 21, 'DNA Lounge: Industrial Night', 'DNA Lounge', 'SoMa', 'nightlife', '$20', 'Darkwave, EBM, and industrial dance.'),
-    ev(6, 11, 'Sunday Jazz Brunch', 'SFJAZZ Center', 'Hayes Valley', 'music', '$25', 'Live jazz trio with brunch menu.'),
-    ev(6, 11, 'Presidio Picnic', 'Crissy Field', 'Presidio', 'outdoor', 'Free', 'Food trucks, live music, Golden Gate views.'),
-    ev(6, 14, 'Roxie Matinee: Moonlight', 'Roxie Theater', 'Mission', 'film', '$14', 'Barry Jenkins Oscar winner.'),
-  ];
 }
 
 // ── Rendering ──
@@ -729,9 +638,8 @@ function renderFeed() {
 
   if (!evts.length) {
     feed.innerHTML = `<div class="empty">
-      <div class="icon">\u{1F32B}\uFE0F</div>
       <p>No events ${activeCat !== 'all' ? `in <b>${activeCat}</b> ` : ''}on this day.</p>
-      <p class="hint">Try another day or run the scraper for fresh data.</p>
+      <p class="hint">Try another day.</p>
     </div>`;
     return;
   }
@@ -759,7 +667,7 @@ function renderFeed() {
               <div class="card-footer">
                 ${e.venue ? `<span class="card-venue">${escHtml(e.venue)}</span>` : ''}
                 <span class="card-hood">${escHtml(e.neighborhood)}</span>
-                <span class="card-tag ${e.category}">${e.category}</span>
+                <span class="card-tag">${e.category}</span>
                 <span class="card-time">${formatTime(e._date)}</span>
                 <span class="card-source">via ${e.source}</span>
               </div>
