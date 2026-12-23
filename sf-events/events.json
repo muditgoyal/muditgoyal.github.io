@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-22T12:47:58.003769-07:00",
-  "event_count": 82,
+  "scraped_at": "2026-12-23T12:26:40.162337-07:00",
+  "event_count": 79,
   "sources": [
     "DoTheBay",
     "DowntownSF",
@@ -10,95 +10,17 @@
   ],
   "events": [
     {
-      "title": "Nights of Wonder",
-      "description": "",
-      "venue": "Transamerica Redwood Park",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-22T12:47:56.877460-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/nights-of-wonder-pyramid-of-light",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "be9a054cfc40"
-    },
-    {
-      "title": "Exhibition",
-      "description": "",
-      "venue": "Transamerica Pyramid Center",
-      "neighborhood": "San Francisco",
-      "category": "art",
-      "start_time": "2026-12-22T12:47:56.878649-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/exhibition-future-pastime-by-syd-mead",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "b2d40eb2c89d"
-    },
-    {
-      "title": "Holiday Afternoon Tea at The Jay",
-      "description": "",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-22T12:47:56.878721-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/holiday-afternoon-tea",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "c21d97572ea4"
-    },
-    {
-      "title": "BRAVURA by Circus Bella",
-      "description": "",
-      "venue": "Dec",
-      "neighborhood": "San Francisco",
-      "category": "culture",
-      "start_time": "2026-12-22T12:47:56.878756-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/starlight-by-circus-bella",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "ab672995adb8"
-    },
-    {
-      "title": "SF Sketchfest 2027",
-      "description": "",
-      "venue": "The Punch Line",
-      "neighborhood": "Financial District",
-      "category": "culture",
-      "start_time": "2026-12-22T12:47:56.878790-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/sf-sketchfest-punch-line-comedy",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "60cb5beaae20"
-    },
-    {
-      "title": "San Francisco Art Week 2027",
-      "description": "",
-      "venue": "Jan",
-      "neighborhood": "San Francisco",
-      "category": "art",
-      "start_time": "2026-12-22T12:47:56.878830-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/san-francisco-art-week",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "5510eb075c94"
-    },
-    {
       "title": "Lightscape",
       "description": "",
       "venue": "San Francisco Botanical Garden",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.084446-07:00",
+      "start_time": "2026-12-23T12:26:38.692223-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/20/lightscape-sf-botanical-garden-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "2c9655ede440"
+      "id": "f3d4688a3103"
     },
     {
       "title": "Holidays at Filoli",
@@ -106,12 +28,12 @@
       "venue": "Filoli Historic House and Garden",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.086065-07:00",
+      "start_time": "2026-12-23T12:26:38.693405-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/14/holidays-at-filoli-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "beb2ee9aa42c"
+      "id": "513fc3c90617"
     },
     {
       "title": "Glow",
@@ -119,12 +41,12 @@
       "venue": "Exploratorium",
       "neighborhood": "San Francisco",
       "category": "art",
-      "start_time": "2026-12-22T12:47:57.088309-07:00",
+      "start_time": "2026-12-23T12:26:38.695056-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/19/glow-exploratorium-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "f2b078181d83"
+      "id": "d1410c890413"
     },
     {
       "title": "San Jose Holiday Lights 2026",
@@ -132,12 +54,12 @@
       "venue": "330 W San Carlos St",
       "neighborhood": "San Francisco",
       "category": "art",
-      "start_time": "2026-12-22T12:47:57.089651-07:00",
+      "start_time": "2026-12-23T12:26:38.696129-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/13/san-jose-holiday-lights-2026-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "6efa9a05f2f3"
+      "id": "3e03ad934928"
     },
     {
       "title": "Magic Of Lights: Drive-Through Holiday Lights Experience",
@@ -145,12 +67,12 @@
       "venue": "Toyota Pavilion at Concord",
       "neighborhood": "San Francisco",
       "category": "art",
-      "start_time": "2026-12-22T12:47:57.091925-07:00",
+      "start_time": "2026-12-23T12:26:38.697498-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/20/magic-of-lights-drive-through-holiday-lights-experience-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "ff3eac4b5dc1"
+      "id": "0fead2acd6aa"
     },
     {
       "title": "AURA",
@@ -158,12 +80,12 @@
       "venue": "Grace Cathedral",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.094182-07:00",
+      "start_time": "2026-12-23T12:26:38.699138-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/5/aura-grace-cathedral-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "e794ea5c57c1"
+      "id": "685554d07139"
     },
     {
       "title": "Cityline Winter Ice Rink",
@@ -171,25 +93,25 @@
       "venue": "Downtown Sunnyvale",
       "neighborhood": "San Francisco",
       "category": "outdoor",
-      "start_time": "2026-12-22T12:47:57.096385-07:00",
+      "start_time": "2026-12-23T12:26:38.700498-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/24/cityline-winter-ice-rink-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "ea4c65c95314"
+      "id": "27768c9bc562"
     },
     {
-      "title": "Female Trouble",
+      "title": "Ray and Paul",
       "description": "",
-      "venue": "The Castro",
-      "neighborhood": "Castro",
-      "category": "film",
-      "start_time": "2026-12-22T12:47:57.098103-07:00",
+      "venue": "The Independent",
+      "neighborhood": "Western Addition",
+      "category": "music",
+      "start_time": "2026-12-23T12:26:38.701817-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/22/female-trouble-in-35mm-tickets",
+      "url": "https://dothebay.com/events/2026/12/23/ray-and-paul-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "5f621fd606a6"
+      "id": "790de178862f"
     },
     {
       "title": "Ali Wong Live",
@@ -197,12 +119,12 @@
       "venue": "The Masonic",
       "neighborhood": "Nob Hill",
       "category": "comedy",
-      "start_time": "2026-12-22T12:47:57.099619-07:00",
+      "start_time": "2026-12-23T12:26:38.702939-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/22/ali-wong-live-tickets",
+      "url": "https://dothebay.com/events/2026/12/23/ali-wong-live-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "b5a0629a042e"
+      "id": "d63b5afa9063"
     },
     {
       "title": "Winter Walk 2026",
@@ -210,12 +132,12 @@
       "venue": "Maiden Lane",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.101364-07:00",
+      "start_time": "2026-12-23T12:26:38.704191-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/9/winter-walk-2026-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "c42f5ff81c69"
+      "id": "bc772860f00b"
     },
     {
       "title": "Very Merry Valencia",
@@ -223,12 +145,12 @@
       "venue": "Valencia St",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.102648-07:00",
+      "start_time": "2026-12-23T12:26:38.705132-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/19/very-merry-valencia-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "5fc523d11a2b"
+      "id": "160597c09e35"
     },
     {
       "title": "A Very Downtown San José Holiday",
@@ -236,12 +158,12 @@
       "venue": "Downtown San Jose",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.104314-07:00",
+      "start_time": "2026-12-23T12:26:38.706402-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/4/a-very-downtown-san-jose-holiday-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "5e21d7735b03"
+      "id": "eb1e82e52203"
     },
     {
       "title": "Christmas Concerts at Grace Cathedral 2026",
@@ -249,25 +171,25 @@
       "venue": "Grace Cathedral",
       "neighborhood": "San Francisco",
       "category": "music",
-      "start_time": "2026-12-22T12:47:57.105964-07:00",
+      "start_time": "2026-12-23T12:26:38.707653-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/12/christmas-concerts-at-grace-cathedral-2026-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "cf7c230e4418"
+      "id": "fe626c5ae406"
     },
     {
-      "title": "Sammy Obeid",
+      "title": "Comedy Allstars",
       "description": "",
-      "venue": "Cobb's Comedy Club",
-      "neighborhood": "North Beach",
+      "venue": "Punch Line San Francisco",
+      "neighborhood": "Financial District",
       "category": "comedy",
-      "start_time": "2026-12-22T12:47:57.107546-07:00",
+      "start_time": "2026-12-23T12:26:38.708764-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/22/sammy-obeid-tickets",
+      "url": "https://dothebay.com/events/2026/12/23/comedy-allstars-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "8cba5ca7e9d0"
+      "id": "93b6ba516e4e"
     },
     {
       "title": "RM x SFMOMA: Between You and Me",
@@ -275,12 +197,12 @@
       "venue": "SFMOMA",
       "neighborhood": "SoMa",
       "category": "art",
-      "start_time": "2026-12-22T12:47:57.109229-07:00",
+      "start_time": "2026-12-23T12:26:38.709980-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/10/3/rm-x-sfmoma-between-you-and-me-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "bd82380153db"
+      "id": "0eab09f51da3"
     },
     {
       "title": "Holiday Shopping at The PIER",
@@ -288,38 +210,38 @@
       "venue": "PIER 39",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.110935-07:00",
+      "start_time": "2026-12-23T12:26:38.711313-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/16/holiday-shopping-at-the-pier-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "6fa667b9e3e0"
+      "id": "a7397056d98d"
     },
     {
-      "title": "Joe Klocek & Friends",
+      "title": "Swingin' Utters, Western Addiction, Seized Up",
       "description": "",
-      "venue": "Punch Line San Francisco",
-      "neighborhood": "Financial District",
-      "category": "comedy",
-      "start_time": "2026-12-22T12:47:57.112452-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/22/joe-klocek-friends-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "6063b081dbf3"
-    },
-    {
-      "title": "The Christmas Jug Band",
-      "description": "",
-      "venue": "The Freight",
-      "neighborhood": "San Francisco",
+      "venue": "Bottom Of The Hill",
+      "neighborhood": "Potrero Hill",
       "category": "music",
-      "start_time": "2026-12-22T12:47:57.113980-07:00",
+      "start_time": "2026-12-23T12:26:38.712636-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/2026/12/22/the-christmas-jug-band-tickets",
+      "url": "https://dothebay.com/events/2026/12/23/swingin-utters-western-addiction-seized-up-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "d07d5a5078c3"
+      "id": "7c3a50d0cb73"
+    },
+    {
+      "title": "Cobb's Comedy Showcase",
+      "description": "",
+      "venue": "Cobb's Comedy Club",
+      "neighborhood": "North Beach",
+      "category": "comedy",
+      "start_time": "2026-12-23T12:26:38.713834-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/12/23/cobb-s-comedy-showcase-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "6c078036a17a"
     },
     {
       "title": "The Banksy Art Exhibit",
@@ -327,12 +249,12 @@
       "venue": "Henry J. Kaiser Center for the Arts",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.115226-07:00",
+      "start_time": "2026-12-23T12:26:38.714761-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/13/the-banksy-art-exhibit-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "2202fe104db2"
+      "id": "90dbb19ed774"
     },
     {
       "title": "Banksy Limitless",
@@ -340,25 +262,12 @@
       "venue": "150 Powell Street",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.116532-07:00",
+      "start_time": "2026-12-23T12:26:38.715746-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/12/4/the-banksy-art-exhibit",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "05f0e2c6099b"
-    },
-    {
-      "title": "Ferry Building Tasting Tour + Alcatraz Excursion",
-      "description": "",
-      "venue": "Ferry Building",
-      "neighborhood": "Embarcadero",
-      "category": "food",
-      "start_time": "2026-12-22T12:47:57.117887-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/weekly/tue/ferry-building-tasting-tour-alcatraz-excursion-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "7eea896f8e74"
+      "id": "4c11e04733b5"
     },
     {
       "title": "The Union Square Holiday Tree",
@@ -366,12 +275,25 @@
       "venue": "Union Square",
       "neighborhood": "Union Square",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.119612-07:00",
+      "start_time": "2026-12-23T12:26:38.717130-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/27/union-square-holiday-tree-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "c90d1252168a"
+      "id": "808c4640f924"
+    },
+    {
+      "title": "Glowfari",
+      "description": "",
+      "venue": "Oakland Zoo",
+      "neighborhood": "San Francisco",
+      "category": "outdoor",
+      "start_time": "2026-12-23T12:26:38.718364-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/11/6/glowfari-oakland-zoo-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "f49af9c934c1"
     },
     {
       "title": "ZooLights",
@@ -379,103 +301,77 @@
       "venue": "San Francisco Zoo",
       "neighborhood": "San Francisco",
       "category": "culture",
-      "start_time": "2026-12-22T12:47:57.121286-07:00",
+      "start_time": "2026-12-23T12:26:38.719597-07:00",
       "price": "See listing",
       "url": "https://dothebay.com/events/2026/11/6/san-francisco-zoolights-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "c2c4966e44be"
+      "id": "d187b7c8e3e0"
     },
     {
-      "title": "Comedy Confessional",
+      "title": "North Beach Food Tour",
       "description": "",
-      "venue": "O’Reillys Pub",
-      "neighborhood": "San Francisco",
-      "category": "comedy",
-      "start_time": "2026-12-22T12:47:57.122968-07:00",
-      "price": "See listing",
-      "url": "https://dothebay.com/events/weekly/tue/comedy-confessional-tickets",
-      "source": "DoTheBay",
-      "image_url": "",
-      "id": "bcdb892dec74"
-    },
-    {
-      "title": "Ferry Building & Ferry Plaza Market Food Tour",
-      "description": "",
-      "venue": "Ferry Building",
-      "neighborhood": "Embarcadero",
+      "venue": "North Beach",
+      "neighborhood": "North Beach",
       "category": "food",
-      "start_time": "2026-12-22T12:47:57.124354-07:00",
+      "start_time": "2026-12-23T12:26:38.720838-07:00",
       "price": "See listing",
-      "url": "https://dothebay.com/events/weekly/tue/ferry-building-ferry-plaza-market-food-tour-tickets",
+      "url": "https://dothebay.com/events/weekly/wed/north-beach-food-tour-tickets",
       "source": "DoTheBay",
       "image_url": "",
-      "id": "940b0a4714cb"
+      "id": "65f5a51b8c18"
     },
     {
-      "title": "AI Book Club: An Illustrated Guide to AI Agents",
-      "description": "​**Decembers book is \"An Illustrated Guide to AI Agents\"!** ​This is a casual-style event. Not a structured presentation on topics. Sometimes, the discussion even drifts away from the chapters, but feel free to grab the mic to help steer it back. ​Feel free to join the discussion even if you have no",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "tech",
-      "start_time": "2026-12-22T21:00:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/ai-builders-and-learners-sf/events/316685067/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-1-square.webp",
-      "id": "a96cc0a7022e"
-    },
-    {
-      "title": " Hillside Holidays ",
-      "description": "The hillside neighborhoods near The Castro each have their own charm, decor, and holiday displays. On this walk, we'll visit several neighborhoods and seek out their holiday stylings. We'll meet at Jane Warner Plaza at the corner of Market and Castro and begin walking at 5:30 ON THE DOT. Please arri",
-      "venue": "Jane Warner Memorial Plaza",
-      "neighborhood": "San Francisco",
-      "category": "outdoor",
-      "start_time": "2026-12-23T01:30:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/san-francisco-city-steps/events/317901505/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-1-square.webp",
-      "id": "e6491f11c5a2"
-    },
-    {
-      "title": "Games Night at Fly Bar!",
-      "description": "Tuesday night is games night at Fly Bar: Board games, chess, cards, and trivia (that game begins around 7:30 and I host it)! RSVP to join one of our reserved tables and feel free to bring games of your own! Some chess, board, and cards will be provided. Playing trivia where you can win some fun priz",
-      "venue": "Fly Bar",
-      "neighborhood": "San Francisco",
-      "category": "theater",
-      "start_time": "2026-12-23T02:00:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/socialsanfrancisco/events/317865964/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-1-square.webp",
-      "id": "0b93fc5387e8"
-    },
-    {
-      "title": "Naughty Or N-Ice Holiday Skate Night (Union Square) - $22",
-      "description": "New this season, Mid-Week Merriment brings a different theme to the ice every Wednesday night at 8:30 p.m. The series begins November 11 with Onesies Wednesday and continues with The Rhinestone Rink, a country-glam night on November 18, Holiday Movie Music Night on December 9, ... The post Naughty O",
-      "venue": "",
-      "neighborhood": "Union Square",
-      "category": "film",
-      "start_time": "2026-12-23T19:00:00-07:00",
-      "price": "$22",
-      "url": "https://sf.funcheap.com/naughty-nice-holiday-skate-night-union-square/",
-      "source": "FunCheap",
-      "image_url": "",
-      "id": "f323da27e094"
-    },
-    {
-      "title": "Comedy Allstars",
+      "title": "Yuletide Oddities Market",
       "description": "",
-      "venue": "The Punch Line",
-      "neighborhood": "Financial District",
-      "category": "comedy",
-      "start_time": "2026-12-23T19:00:00-07:00",
+      "venue": "Winchester Mystery House",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-23T12:26:38.722207-07:00",
+      "price": "See listing",
+      "url": "https://dothebay.com/events/2026/11/28/yuletide-oddities-market-tickets",
+      "source": "DoTheBay",
+      "image_url": "",
+      "id": "dc9f3abfbf2e"
+    },
+    {
+      "title": "Nights of Wonder",
+      "description": "",
+      "venue": "Transamerica Redwood Park",
+      "neighborhood": "San Francisco",
+      "category": "culture",
+      "start_time": "2026-12-23T12:26:39.116504-07:00",
       "price": "Free",
-      "url": "https://downtownsf.org/do/comedy-allstars",
+      "url": "https://downtownsf.org/do/nights-of-wonder-pyramid-of-light",
       "source": "DowntownSF",
       "image_url": "",
-      "id": "8d0d88063d34"
+      "id": "24fec85586b0"
+    },
+    {
+      "title": "SF Art Week",
+      "description": "",
+      "venue": "11am - 5pm",
+      "neighborhood": "San Francisco",
+      "category": "art",
+      "start_time": "2026-12-23T12:26:39.117456-07:00",
+      "price": "Free",
+      "url": "https://downtownsf.org/do/sf-art-week-maryam-yousif-and-malcolm-kenter",
+      "source": "DowntownSF",
+      "image_url": "",
+      "id": "704f6ddb6ccc"
+    },
+    {
+      "title": "San Francisco Art Week 2027",
+      "description": "",
+      "venue": "Jan",
+      "neighborhood": "San Francisco",
+      "category": "art",
+      "start_time": "2026-12-23T12:26:39.117587-07:00",
+      "price": "Free",
+      "url": "https://downtownsf.org/do/san-francisco-art-week",
+      "source": "DowntownSF",
+      "image_url": "",
+      "id": "d925183f3fb5"
     },
     {
       "title": "AI Tech & Startup Night — San Francisco",
@@ -489,6 +385,19 @@
       "source": "Meetup",
       "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
       "id": "3bb0782f0def"
+    },
+    {
+      "title": "Featured International Meetup Trips for 2026 & 2027",
+      "description": "**This Zoom Overseas Q & A is a monthly event.** Video Link: **[https://meet.google.com/irp-rnyi-fgb](https://meet.google.com/irp-rnyi-fgb)** No software or download needed. Just open in a browser. The date gets moved right before the event occurs. This way all the links posted to events keep workin",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "tech",
+      "start_time": "2026-12-24T02:00:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/moretoexplore/events/297487010/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-4-square.webp",
+      "id": "38578bc59491"
     },
     {
       "title": "New Friends & New Connections, Millennials and Gen Z",
@@ -517,17 +426,17 @@
       "id": "86e00feb2e3b"
     },
     {
-      "title": "2026 Christmas GeoRace: Free GPS Scavenger Hunt (SF) - FREE",
-      "description": "Join The Great Christmas Quest, a GPS-powered GeoRace outdoor challenge at Sue Bierman Park in San Francisco, California. The race opens Thursday, December 24 at 10:00 AM local time. Reach the checkpoints and answer the same featured questions as racers in other participating cities. Head ... The po",
+      "title": "Updates for CAMPING. AND Newbie/First Timer/Seasoned Question and Answer",
+      "description": "**This Zoom Local Events/Beginner Camping Q & A is a monthly event.** Video Link: [https://meet.google.com/irp-rnyi-fgb](https://meet.google.com/irp-rnyi-fgb) No software or download needed. Just open in a browser. We have some fun and social Local Camping events ahead. And Epic Adventure leads to C",
       "venue": "",
       "neighborhood": "San Francisco",
-      "category": "outdoor",
-      "start_time": "2026-12-24T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://sf.funcheap.com/2026-christmas-georace-free-gps-scavenger-hunt-sf/",
-      "source": "FunCheap",
-      "image_url": "",
-      "id": "25c0a694c2db"
+      "category": "tech",
+      "start_time": "2026-12-24T03:30:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/moretoexplore/events/302675324/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-4-square.webp",
+      "id": "733687820b14"
     },
     {
       "title": "Holidays at Verjus",
@@ -608,32 +517,6 @@
       "id": "ea84e9af5a8f"
     },
     {
-      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade (Alameda) - FREE",
-      "description": "Looking for a wacky, whimsical, and creative alternative to your traditional holiday routine? Put on your silliest outfit, grab your friends, family, and neighbors and join us at Webster Street Park for the Parade of Fools! You can… Make a trash-art tutu Learn silly skills like hula hooping ... The ",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "outdoor",
-      "start_time": "2026-12-27T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
-      "source": "FunCheap",
-      "image_url": "",
-      "id": "a57a052b7ecf"
-    },
-    {
-      "title": "Try a Free Walking Exoskeleton on SF Hills (Golden Gate Overlook) - FREE",
-      "description": "What does a little extra help on a hill feel like? Come try Vastnaut One at Golden Gate Overlook in San Francisco on Sunday, December 27, from 10 AM to 4 PM PT. Vastnaut One is a wearable exoskeleton that straps around your waist and legs. ... The post Try a Free Walking Exoskeleton on SF Hills (Gol",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "outdoor",
-      "start_time": "2026-12-27T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://sf.funcheap.com/free-walking-exoskeleton-sf-hills-golden-gate-overlook/",
-      "source": "FunCheap",
-      "image_url": "",
-      "id": "bcc00b746377"
-    },
-    {
       "title": "Your Next Comic",
       "description": "",
       "venue": "4pm",
@@ -673,6 +556,19 @@
       "id": "78370d126464"
     },
     {
+      "title": "​Afternoon Walk & Hangout",
+      "description": "Event Description Come join Sangam Social House for a relaxed afternoon walk through the rooftop gardens at Salesforce Park! Whether you are new to the Bay Area or just looking to meet friendly faces, this is an easy, low-pressure way to unwind and connect. The Plan: 3:00 PM: Meet at the Main Plaza ",
+      "venue": "Salesforce Park",
+      "neighborhood": "San Francisco",
+      "category": "outdoor",
+      "start_time": "2026-12-30T23:00:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/sangam-social-house/events/317576225/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-5-square.webp",
+      "id": "d2d8f4f806cc"
+    },
+    {
       "title": "Connections at The Jay",
       "description": "",
       "venue": "6pm - 7:30pm",
@@ -686,19 +582,6 @@
       "id": "7f4aaf508714"
     },
     {
-      "title": "New Year's at Osha Thai",
-      "description": "",
-      "venue": "8pm - 2am",
-      "neighborhood": "San Francisco",
-      "category": "tech",
-      "start_time": "2026-12-31T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://downtownsf.org/do/new-years-at-osha-thai-sa-wa-di-paradise-2027",
-      "source": "DowntownSF",
-      "image_url": "",
-      "id": "49dcf1353c4a"
-    },
-    {
       "title": "New Year's Eve Party at PABU",
       "description": "",
       "venue": "PABU Izakaya",
@@ -710,6 +593,19 @@
       "source": "DowntownSF",
       "image_url": "",
       "id": "0ba4bcb01333"
+    },
+    {
+      "title": "New Year's at Osha Thai",
+      "description": "",
+      "venue": "8pm - 2am",
+      "neighborhood": "San Francisco",
+      "category": "tech",
+      "start_time": "2026-12-31T19:00:00-07:00",
+      "price": "Free",
+      "url": "https://downtownsf.org/do/new-years-at-osha-thai-sa-wa-di-paradise-2027",
+      "source": "DowntownSF",
+      "image_url": "",
+      "id": "49dcf1353c4a"
     },
     {
       "title": "Midnight in the Conservatory",
@@ -736,6 +632,19 @@
       "source": "DowntownSF",
       "image_url": "",
       "id": "1329ca554402"
+    },
+    {
+      "title": "Operation New Year's Eve -- Chasing Lights, Final, SF",
+      "description": "**Chasing Lights, Final: Operation New Year's Eve, SF** Thursday, Dec 31 · Chinatown → Embarcadero · Fireworks at midnight The last stop of Chasing Lights: ring in 2027 together with the fireworks over the Bay. We call it an **operation** cause it has multiple events, happening at different places, ",
+      "venue": "Origin Lab Coffee & Matcha",
+      "neighborhood": "San Francisco",
+      "category": "music",
+      "start_time": "2027-01-01T00:30:00.000Z",
+      "price": "See listing",
+      "url": "https://www.meetup.com/townflame/events/317323829/",
+      "source": "Meetup",
+      "image_url": "/images/fallbacks/redesign/group-cover-2-square.webp",
+      "id": "bd04dab78f6b"
     },
     {
       "title": "Dance into 2027! Join the Revelry",
@@ -790,19 +699,6 @@
       "id": "7f264ab8feb5"
     },
     {
-      "title": "San Jose’s 2026 “Christmas in the Park” (Final Day) - FREE",
-      "description": "The post San Jose’s 2026 “Christmas in the Park” (Final Day) appeared first on Funcheap .",
-      "venue": "",
-      "neighborhood": "San Francisco",
-      "category": "outdoor",
-      "start_time": "2027-01-03T19:00:00-07:00",
-      "price": "Free",
-      "url": "https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/",
-      "source": "FunCheap",
-      "image_url": "",
-      "id": "8e4e061db5c0"
-    },
-    {
       "title": "tinker nights ⟡ hardware hacking & playful experimentation",
       "description": "",
       "venue": "",
@@ -855,6 +751,19 @@
       "id": "9bc3c18f91db"
     },
     {
+      "title": "“Avatar” Live in Concert with SF Symphony (January 8-9) - $39.5",
+      "description": "The post “Avatar” Live in Concert with SF Symphony (January 8-9) appeared first on Funcheap .",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "music",
+      "start_time": "2027-01-08T19:00:00-07:00",
+      "price": "$39",
+      "url": "https://sf.funcheap.com/avatar-live-in-concert-with-sf-symphony-january-8-9/",
+      "source": "FunCheap",
+      "image_url": "",
+      "id": "9510f4d3a37a"
+    },
+    {
       "title": "In the Mix",
       "description": "",
       "venue": "",
@@ -892,6 +801,19 @@
       "source": "Luma",
       "image_url": "",
       "id": "9d8509baaf2b"
+    },
+    {
+      "title": "“Avatar” Live in Concert with SF Symphony (January 8-9) - $49.5",
+      "description": "The post “Avatar” Live in Concert with SF Symphony (January 8-9) appeared first on Funcheap .",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "music",
+      "start_time": "2027-01-09T19:00:00-07:00",
+      "price": "$49",
+      "url": "https://sf.funcheap.com/avatar-live-in-concert-with-sf-symphony-january-8-9-2/",
+      "source": "FunCheap",
+      "image_url": "",
+      "id": "12dcb555ac7a"
     },
     {
       "title": "Junbi Mountain View Matcha Omakase Experience",
@@ -1063,17 +985,56 @@
       "id": "792fe0c72f4f"
     },
     {
-      "title": "San Francisco BodyTalk",
-      "description": "BodyTalk is a comprehensive and personalized healthcare system unique in its ability to restore coherence across body, mind, and spirit. Experience a group BodyTalk healing session, join in group discussion, breakout sessions, and shared reflections and insight. Your Body as a Network of Intelligenc",
-      "venue": "245 South Van Ness Avenue",
+      "title": "FREE TIX: “Drunk Theatre” SF’s Wildest Holiday Comedy Show (Feb. 6) - FREE",
+      "description": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians. What could go wrong?! Drunk Theatre is the entirely improvised, unpredictable, and crazy comedy show that’ll kick your weekend into overdrive. See what the SF Chronicle, CBS, LA Times, ",
+      "venue": "",
       "neighborhood": "San Francisco",
-      "category": "lectures",
-      "start_time": "2027-01-13T02:30:00.000Z",
-      "price": "See listing",
-      "url": "https://www.meetup.com/san-francisco-bodytalk/events/317912690/",
-      "source": "Meetup",
-      "image_url": "/images/fallbacks/redesign/group-cover-3-square.webp",
-      "id": "cf089952dad0"
+      "category": "comedy",
+      "start_time": "2027-02-06T19:00:00-07:00",
+      "price": "Free",
+      "url": "https://sf.funcheap.com/drunk-theatre-sf-wildest-comedy-show-feb-6/",
+      "source": "FunCheap",
+      "image_url": "",
+      "id": "32700e1f2e2c"
+    },
+    {
+      "title": "FREE TIX: “Drunk Theatre” SF’s Wildest Holiday Comedy Show (Feb. 20) - FREE",
+      "description": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians. What could go wrong?! Drunk Theatre is the entirely improvised, unpredictable, and crazy comedy show that’ll kick your weekend into overdrive. See what the SF Chronicle, CBS, LA Times, ",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "comedy",
+      "start_time": "2027-02-20T19:00:00-07:00",
+      "price": "Free",
+      "url": "https://sf.funcheap.com/drunk-theatre-sf-wildest-comedy-show-feb-20/",
+      "source": "FunCheap",
+      "image_url": "",
+      "id": "3c88df33313a"
+    },
+    {
+      "title": "FREE TIX: “Drunk Theatre” SF’s Wildest Holiday Comedy Show (Mar. 6) - FREE",
+      "description": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians. What could go wrong?! Drunk Theatre is the entirely improvised, unpredictable, and crazy comedy show that’ll kick your weekend into overdrive. See what the SF Chronicle, CBS, LA Times, ",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "comedy",
+      "start_time": "2027-03-06T19:00:00-07:00",
+      "price": "Free",
+      "url": "https://sf.funcheap.com/drunk-theatre-sf-wildest-comedy-show-mar-6/",
+      "source": "FunCheap",
+      "image_url": "",
+      "id": "e9d2a3f27a8c"
+    },
+    {
+      "title": "FREE TIX: “Drunk Theatre” SF’s Wildest Holiday Comedy Show (Mar. 20) - FREE",
+      "description": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians. What could go wrong?! Drunk Theatre is the entirely improvised, unpredictable, and crazy comedy show that’ll kick your weekend into overdrive. See what the SF Chronicle, CBS, LA Times, ",
+      "venue": "",
+      "neighborhood": "San Francisco",
+      "category": "comedy",
+      "start_time": "2027-03-20T19:00:00-07:00",
+      "price": "Free",
+      "url": "https://sf.funcheap.com/drunk-theatre-sf-wildest-comedy-show-mar-20/",
+      "source": "FunCheap",
+      "image_url": "",
+      "id": "0b7d69d1ae2e"
     }
   ]
 }
